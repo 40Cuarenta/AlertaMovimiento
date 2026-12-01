@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="DotMatrixTextView">
+        <attr name="dmText" format="string" />
+        <attr name="dmTextSize" format="dimension" />
+        <attr name="dmTextColor" format="color" />
+        <attr name="dmCenter" format="boolean" />
+    </declare-styleable>
+</resources>

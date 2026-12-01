@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AlertaMovimiento</string>
+
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_sensor">Sensor</string>
+    <string name="nav_eventos">Eventos</string>
+
+    <string name="header_inicio">Overview</string>
+    <string name="header_sensor">Sensor</string>
+    <string name="header_eventos">Eventos</string>
+
+    <string name="inicio_sensor_disponible">Acelerómetro · Listo</string>
+    <string name="inicio_sensor_no_disponible">Sin acelerómetro</string>
+    <string name="inicio_ir_sensor">Abrir detector</string>
+
+    <string name="sensor_estado_detenido">En espera</string>
+    <string name="sensor_estado_activo">Activo</string>
+    <string name="sensor_btn_iniciar">Iniciar</string>
+    <string name="sensor_btn_detener">Detener</string>
+    <string name="sensor_sin_hardware_aviso">Este dispositivo no cuenta con acelerómetro.</string>
+
+    <string name="eventos_limpiar">Limpiar</string>
+    <string name="eventos_vacio">Sin alertas registradas todavía.</string>
+    <string name="eventos_confirmar_limpiar_titulo">Limpiar historial</string>
+    <string name="eventos_confirmar_limpiar_msg">¿Deseas eliminar todos los eventos registrados?</string>
+    <string name="accion_cancelar">Cancelar</string>
+    <string name="accion_eliminar">Eliminar</string>
+    <string name="sensor_umbrales">Umbrales: Fuerte ≥ %1$s m/s²  ·  Posible caída ≥ %2$s m/s²</string>
+</resources>

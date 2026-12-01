@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="18dp">
+
+        <TextView
+            android:id="@+id/tv_sensor_aviso_hardware"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_tile_pearl"
+            android:backgroundTint="@color/status_caida_bg"
+            android:padding="14dp"
+            android:text="@string/sensor_sin_hardware_aviso"
+            android:textColor="@color/status_caida"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_tile_pearl"
+                android:orientation="vertical"
+                android:paddingHorizontal="14dp"
+                android:paddingVertical="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Eje X"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+
+                <com.moviles.alertamovimiento.presentation.common.DotMatrixTextView
+                    android:id="@+id/dm_eje_x"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    app:dmText="0.00"
+                    app:dmTextColor="@color/text_primary"
+                    app:dmTextSize="18dp" />
+            </LinearLayout>
+
+            <Space
+                android:layout_width="10dp"
+                android:layout_height="wrap_content" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_tile_pearl"
+                android:orientation="vertical"
+                android:paddingHorizontal="14dp"
+                android:paddingVertical="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Eje Y"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+
+                <com.moviles.alertamovimiento.presentation.common.DotMatrixTextView
+                    android:id="@+id/dm_eje_y"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    app:dmText="0.00"
+                    app:dmTextColor="@color/text_primary"
+                    app:dmTextSize="18dp" />
+            </LinearLayout>
+
+            <Space
+                android:layout_width="10dp"
+                android:layout_height="wrap_content" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_tile_pearl"
+                android:orientation="vertical"
+                android:paddingHorizontal="14dp"
+                android:paddingVertical="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Eje Z"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+
+                <com.moviles.alertamovimiento.presentation.common.DotMatrixTextView
+                    android:id="@+id/dm_eje_z"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    app:dmText="0.00"
+                    app:dmTextColor="@color/text_primary"
+                    app:dmTextSize="18dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Controles cápsula Iniciar / Detener inspirados en el botón Start Brew -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_iniciar"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:backgroundTint="@color/charcoal_ink"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:paddingHorizontal="22dp"
+                android:text="@string/sensor_btn_iniciar"
+                android:textAllCaps="false"
+                android:textColor="@color/on_charcoal"
+                android:textSize="13sp"
+                app:cornerRadius="100dp"
+                app:icon="@drawable/ic_play"
+                app:iconPadding="6dp"
+                app:iconSize="16dp"
+                app:iconTint="@color/on_charcoal" />
+
+            <Space
+                android:layout_width="10dp"
+                android:layout_height="wrap_content" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_detener"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:backgroundTint="@color/surface_pearl"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:paddingHorizontal="22dp"
+                android:text="@string/sensor_btn_detener"
+                android:textAllCaps="false"
+                android:textColor="@color/text_primary"
+                android:textSize="13sp"
+                app:cornerRadius="100dp"
+                app:elevation="0dp"
+                app:icon="@drawable/ic_stop"
+                app:iconPadding="6dp"
+                app:iconSize="15dp"
+                app:iconTint="@color/text_primary" />
+        </LinearLayout>
+
+        <!-- Orbe detector de movimiento con degradado multicolor RGB animado -->
+        <FrameLayout
+            android:layout_width="214dp"
+            android:layout_height="214dp"
+            android:layout_marginTop="10dp">
+
+            <com.moviles.alertamovimiento.presentation.sensor.RgbActivityOrbView
+                android:id="@+id/rgb_orb_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_sensor_estado_monitoreo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/sensor_estado_detenido"
+                    android:textColor="#BFD0C7"
+                    android:textSize="12sp" />
+
+                <com.moviles.alertamovimiento.presentation.common.DotMatrixTextView
+                    android:id="@+id/dm_sensor_intensidad"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    app:dmCenter="true"
+                    app:dmText="0.00"
+                    app:dmTextColor="@color/surface_white"
+                    app:dmTextSize="28dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="m/s²"
+                    android:textColor="#9AA9A1"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Panel inferior de actividad en tiempo real con curva RGB multicolor -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_panel_dark"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Actividad del sensor"
+                    android:textColor="@color/surface_white"
+                    android:textSize="16sp" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:background="@drawable/bg_pill_glass"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="12dp">
+
+                    <View
+                        android:id="@+id/dot_sensor_nivel"
+                        android:layout_width="6dp"
+                        android:layout_height="6dp"
+                        android:background="@drawable/bg_circle_white"
+                        android:backgroundTint="#9AA9A1" />
+
+                    <TextView
+                        android:id="@+id/tv_sensor_nivel_badge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:letterSpacing="0.01"
+                        android:text="@string/sensor_estado_detenido"
+                        android:textColor="@color/surface_white"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <com.moviles.alertamovimiento.presentation.sensor.IntensidadChartView
+                android:id="@+id/chart_intensidad"
+                android:layout_width="match_parent"
+                android:layout_height="136dp"
+                android:layout_marginTop="14dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:id="@+id/tv_sensor_umbrales"
+                android:textColor="#8E9C94"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

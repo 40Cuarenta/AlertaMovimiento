@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.AlertaMovimiento" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/charcoal_ink</item>
+        <item name="colorPrimaryDark">@color/charcoal_ink</item>
+        <item name="colorOnPrimary">@color/on_charcoal</item>
+        <item name="colorPrimaryContainer">@color/sage_mid</item>
+        <item name="colorSecondary">@color/sage_mid</item>
+        <item name="colorSecondaryContainer">@color/charcoal_ink</item>
+        <item name="colorOnSecondaryContainer">@color/surface_white</item>
+        <item name="colorSurface">@color/surface_pearl</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.AlertaMovimiento" parent="Base.Theme.AlertaMovimiento" />
+
+    <style name="NavActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/charcoal_ink</item>
+        <item name="android:width">52dp</item>
+        <item name="android:height">34dp</item>
+    </style>
+</resources>

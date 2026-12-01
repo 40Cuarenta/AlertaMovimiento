@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta minimalista inspirada en hardware industrial / estilo sage & alabaster -->
+    <color name="background">#EAECEB</color>
+    <color name="surface_pearl">#F4F5F4</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="surface_recessed">#DFE2E0</color>
+    <!-- Acentos Sage / Eucalipto y Carbón -->
+    <color name="sage_start">#A4C3B4</color>
+    <color name="sage_mid">#83A796</color>
+    <color name="sage_end">#6F9382</color>
+    <color name="charcoal_ink">#1B1E1C</color>
+    <color name="panel_dark">#1D2320</color>
+    <color name="on_charcoal">#FFFFFF</color>
+    <!-- Textos -->
+    <color name="text_primary">#1A1D1B</color>
+    <color name="text_secondary">#828884</color>
+    <color name="text_on_sage">#FFFFFF</color>
+    <color name="text_on_sage_muted">#DCEAE3</color>
+    <!-- Estados semánticos discretos -->
+    <color name="status_normal">#2E8B63</color>
+    <color name="status_fuerte">#D97706</color>
+    <color name="status_caida">#DC2626</color>
+    <color name="status_caida_bg">#FCE8E8</color>
+</resources>
